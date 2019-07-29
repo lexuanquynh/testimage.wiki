@@ -20,3 +20,5 @@ anh 6![aaa](1.png)
 
 fuck 
 ![](/images/1.png)
+
+![Simulator Screen Shot - iPad Pro (9 7-inch) - 2019-07-29 at 09 50 40](https://user-images.githubusercontent.com/17588791/62018923-eb501800-b1e6-11e9-86b8-25fc14f0543f.png)
