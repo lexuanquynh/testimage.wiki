@@ -6,3 +6,11 @@ anh:
 
 anh 2
 ![](/images/funny.jpg)
+
+![](/images/1.png)
+
+![](images/1.png)
+
+![](testimage/images/1.png)
+
+![](/testimage/images/1.png)
