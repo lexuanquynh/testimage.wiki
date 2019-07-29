@@ -1,4 +1,8 @@
 Welcome to the testimage wiki!
+
 anh:
-<img src="images/GC_NewHomeViewController.png">
-![Folder Permissions](images/GC_NewHomeViewController.png)
+
+![logo](/images/GC_HomePatientSearchView.png)
+
+anh 2
+![](/images/funny.jpg)
